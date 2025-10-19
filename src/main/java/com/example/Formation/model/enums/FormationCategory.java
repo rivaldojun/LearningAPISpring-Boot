@@ -1,0 +1,19 @@
+package com.example.Formation.model.enums;
+
+public enum FormationCategory {
+    PROGRAMMATION,
+    DATA_SCIENCE,
+    CYBERSECURITE,
+    CLOUD_COMPUTING,
+    DEVOPS,
+    INTELLIGENCE_ARTIFICIELLE,
+    RESEAUX,
+    BASES_DE_DONNEES,
+    DEVELOPPEMENT_WEB,
+    DEVELOPPEMENT_MOBILE,
+    DESIGN_UI_UX,
+    MARKETING_DIGITAL,
+    GESTION_DE_PROJET,
+    ENTREPRENEURIAT,
+    AUTRE
+}
